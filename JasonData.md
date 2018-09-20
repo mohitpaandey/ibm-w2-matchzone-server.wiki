@@ -13,10 +13,10 @@
 			"PinCode":"Integer",
 			"Languages":"String"
                         "Age":"Integer",
-                         "BloodGroup":"String",
-                         "LinkedIn":"String",
-                         "Email-Id":"String",
-                         "GitHub":"String",
+                        "Blood Group":"String",
+                        "LinkedIn":"String",
+                        "Email-Id":"String",
+                        "GitHub":"String",
 			
 			}
 			]
