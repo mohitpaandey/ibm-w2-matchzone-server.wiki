@@ -1,1 +1,1 @@
-![](https://github.com/mohitpaandey/Image/blob/master/Architecture%20Design.png
+![](https://github.com/mohitpaandey/Image/blob/master/Architecture%20Design.png)
