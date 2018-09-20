@@ -27,11 +27,17 @@
 				
 			"Education":"String",
 			"Course":"String",
-			"Specialization":"String",
-			"University/Institue":"String",
+			"Specialisation":"String",
+			"University/Institute":"String",
 			"Course Type":"String",
 			"Passing Year":"Integer",
-			"Grading System":"Integer"ug, pg ,doj, location,
+			"Grading System":"Integer",
+                        "Higher Secondary":"String",
+                        "Duration":"From-To",
+                        "Location":"String", 
+                        "Senior Secondary":"String",
+                        "Duration":"From-To",
+                        "Location":"String",
                         
 
 				
@@ -65,8 +71,12 @@
 			"Duration":"Integer",
 			"Project Details":"String",
 			"Project Members":"String",
-			"Role":"String","Project Location":"String","Project At":"String","Team Size":"Integer",
-                        "Skills":"project url,
+			"Role":"String",
+                        "Project Location":"String",
+                        "Project At":"String", 
+                        "Team Size":"Integer",
+                        "Skills":"String",
+                        "Project URL":"String",
 
 
 			}
@@ -77,8 +87,9 @@
 	{
 		
 	"Location":[{
-		      "City":"String"
-"State":"String","Country":"String"
+		      "City":"String",
+                      "State":"String", 
+                      "Country":"String"
 
 			}
 			]
@@ -86,10 +97,16 @@
 				
 		
 	{
-	"Certification":[{name id authority skills duration
+	"Certification":[{
+                         
+                           "Certification name":"String",
+                           "Certification authority:"String",
+                           "License number":"String",
+                           "Duration From":"Integer",
+                           "Duration To":"Integer",
+                           "Certification URL":"String",
 			
-		    "Experience":"Integer"
-
+		    
 			}
 			]
 			}		
