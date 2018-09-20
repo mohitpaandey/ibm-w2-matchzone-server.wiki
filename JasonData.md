@@ -11,7 +11,12 @@
 			"PermanentAddress:"String",
 			"HomeTown":"String",
 			"PinCode":"Integer",
-			"Languges":"String"
+			"Languages":"String"
+                        "Age":"Integer",
+                         "BloodGroup":"String",
+                         "LinkedIn":"String",
+                         "Email-Id":"String",
+                         "GitHub":"String",
 			
 			}
 			]
@@ -26,7 +31,9 @@
 			"University/Institue":"String",
 			"Course Type":"String",
 			"Passing Year":"Integer",
-			"Grading System":"Integer"
+			"Grading System":"Integer"ug, pg ,doj, location,
+                        
+
 				
 				}
 				]
@@ -39,6 +46,7 @@
 
 		"IT Skills":"String",
 		"Version":"Integer",
+                 "Level":"Integer",
 		"Last used":"Integer",
 		
 		}
@@ -57,7 +65,10 @@
 			"Duration":"Integer",
 			"Project Details":"String",
 			"Project Members":"String",
-			"Role":"String",
+			"Role":"String","Project Location":"String","Project At":"String","Team Size":"Integer",
+                        "Skills":"project url,
+
+
 			}
 			]
 			}
@@ -65,8 +76,9 @@
 
 	{
 		
-	"Preferred Location":[{
-		      "Location":"String"
+	"Location":[{
+		      "City":"String"
+"State":"String","Country":"String"
 
 			}
 			]
@@ -74,7 +86,7 @@
 				
 		
 	{
-	"Experience":[{
+	"Certification":[{name id authority skills duration
 			
 		    "Experience":"Integer"
 
