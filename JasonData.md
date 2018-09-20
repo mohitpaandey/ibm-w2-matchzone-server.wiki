@@ -4,13 +4,14 @@
 	
 	"Personal Data":[
 			{
-			"userName":"String",
-			"dateOfBirth":"Integer",
+			
+                        "user Name":"String",
+			"Date Of Birth":"Integer",
 			"Gender":"String",
 			"Marital Status":"String",
-			"PermanentAddress:"String",
-			"HomeTown":"String",
-			"PinCode":"Integer",
+			"Permanent Address:"String",
+			"Home Town":"String",
+			"Pin Code":"Integer",
 			"Languages":"String"
                         "Age":"Integer",
                         "Blood Group":"String",
