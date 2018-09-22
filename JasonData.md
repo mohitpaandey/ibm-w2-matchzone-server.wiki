@@ -34,10 +34,10 @@
 			"Passing Year":"Integer",
 			"Grading System":"Integer",
                         "Higher Secondary":"String",
-                        "Duration":"From-To",
+                        "YearOfPassing":"Integer",
                         "Location":"String", 
                         "Senior Secondary":"String",
-                        "Duration":"From-To",
+                        "YearofPassing":"Integer",
                         "Location":"String",
                         
 
