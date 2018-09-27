@@ -5,7 +5,7 @@
 	"Personal Data":[
 			{
 			
-                        "user Name":"String",
+                        "User Name":"String",
 			"Date Of Birth":"Date()",
 			"Gender":"String",
 			"Marital Status":"String",
@@ -15,9 +15,9 @@
 			"Languages":"String"
                         "Age":"Integer",
                         "Blood Group":"String",
-                        "LinkedIn":"String",
+                        "LinkedIn URL":"String",
                         "Email-Id":"String",
-                        "GitHub":"String",
+                        "GitHub URL":"String",
 			
 			}
 			]
