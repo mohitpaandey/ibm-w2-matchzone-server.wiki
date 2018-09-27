@@ -6,7 +6,7 @@
 			{
 			
                         "user Name":"String",
-			"Date Of Birth":"Integer",
+			"Date Of Birth":"Date()",
 			"Gender":"String",
 			"Marital Status":"String",
 			"Permanent Address:"String",
@@ -32,12 +32,12 @@
 			"University/Institute":"String",
 			"Course Type":"String",
 			"Passing Year":"Integer",
-			"Grading System":"Integer",
+			"Grading System":"String",
                         "Higher Secondary":"String",
-                        "YearOfPassing":"Integer",
+                        "Year Of Passing":"Integer",
                         "Location":"String", 
                         "Senior Secondary":"String",
-                        "YearofPassing":"Integer",
+                        "Year of Passing":"Integer",
                         "Location":"String",
                         
 
@@ -52,8 +52,8 @@
 		
 
 		"IT Skills":"String",
-		"Version":"Integer",
-                 "Level":"Integer",
+		"Version":"String",
+                "Level":"String",
 		"Last used":"Integer",
 		
 		}
