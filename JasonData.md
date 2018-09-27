@@ -54,7 +54,7 @@
 		"IT Skills":"String",
 		"Version":"String",
                 "Level":"String",
-		"Last used":"Integer",
+		"Last used":"String",
 		
 		}
 		]
@@ -71,7 +71,7 @@
 			"Project Status":"String",
 			"Duration":"Integer",
 			"Project Details":"String",
-			"Project Members":"String",
+			"Project Members":"Integer",
 			"Role":"String",
                         "Project Location":"String",
                         "Project At":"String", 
