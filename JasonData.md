@@ -30,7 +30,6 @@
 			"Course":"String",
 			"Specialisation":"String",
 			"University/Institute":"String",
-			"Course Type":"String",
 			"Passing Year":"Integer",
 			"Grading System":"String",
                         "Higher Secondary":"String",
